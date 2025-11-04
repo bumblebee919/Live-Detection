@@ -1,0 +1,5 @@
+train: path/to/sleep_images/train
+val: path/to/sleep_images/val
+
+nc: 2
+names: ['attentive', 'sleeping']
